@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eclipse Model Kenya</title>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500&family=Jost:wght@300;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<div class="moon" aria-hidden="true"></div>
+<h1>Eclipse Model Kenya</h1>
+<p>Developing faces. Connecting brands.</p>
+<p>Thank you for your interest in joining us. Share your details below so our team can review your profile.</p>
+<a class="btn" href="#apply">Apply now</a>
+<form id="apply">
+<h2>Personal information</h2>
+<label>Full name<input name="Full name" required></label>
+<label>Age<input name="Age" type="number" min="1" required></label>
+<label>Gender<input name="Gender" required></label>
+<label>Search your location<input id="q" placeholder="e.g. Kilimani, Nairobi"></label>
+<button type="button" id="find">Search</button>
+<p>Check that the map shows the right place.</p>
+<iframe id="picker" title="Map of your location" src="https://maps.google.com/maps?q=Nairobi,Kenya&output=embed"></iframe>
+<label>Current location (town and area)<input name="Current location" id="loc" required></label>
+<p><a id="map" href="https://www.google.com/maps/search/?api=1&query=Kenya" target="_blank" rel="noopener">See location on Google Maps</a></p>
+<label>Phone number<input name="Phone number" type="tel" required></label>
+<label>Email address (if available)<input name="Email" type="email"></label>
+<label>Parent or guardian name and phone (required if under 18)<input name="Parent or guardian" id="g"></label>
+<h2>Physical details</h2>
+<label>Height (cm)<input name="Height (cm)" type="number" required></label>
+<label>Bust or chest (cm)<input name="Bust/chest (cm)" type="number"></label>
+<label>Waist (cm)<input name="Waist (cm)" type="number"></label>
+<label>Hips (cm)<input name="Hips (cm)" type="number"></label>
+<label>Shoe size<input name="Shoe size"></label>
+<label>Eye colour<input name="Eye colour"></label>
+<label>Hair colour<input name="Hair colour"></label>
+<h2>Preferred categories</h2>
+<div class="c" id="cats"></div>
+<label>Other (please specify)<input name="Other category"></label>
+<h2>Your photos</h2>
+<p>Send recent Polaroids (digitals) with your application:</p>
+<ul><li>Full body</li><li>Half body</li><li>Clear close-up of your face</li><li>Side profile</li></ul>
+<p>Use natural light and a plain background, with no filters or heavy editing.</p>
+<p>If available, you can also share previous modelling work, a runway-walk video and posing videos.</p>
+<label>Portfolio or social media links<input name="Links"></label>
+<h2>Next steps</h2>
+<p>Once we receive your details and materials, our team will review your profile and get back to you.</p>
+<button>Copy my application</button>
+<p id="msg" role="status"></p>
+<textarea id="out" rows="10" hidden readonly aria-label="Your application"></textarea>
+</form>
+<p>Thank you for considering Eclipse Model Kenya. 🌙</p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
